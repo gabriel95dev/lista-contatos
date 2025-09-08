@@ -1,0 +1,76 @@
+/* Adicione esta regra de estilo para alinhar a imagem e o texto */
+.lista-contatos li {
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 1rem;
+    margin-bottom: 0.8rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+  
+  body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f6fa;
+      color: #2f3640;
+    }
+    
+    header {
+      background: #273c75;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+    
+    .container {
+      display: flex;
+      min-height: 80vh;
+    }
+    
+    .lista-contatos, .form-contato {
+      flex: 1;
+      padding: 2rem;
+    }
+    
+    .lista-contatos {
+      border-right: 2px solid #dcdde1;
+    }
+    
+    .lista-contatos ul {
+      list-style: none;
+      padding: 0;
+    }
+    
+    .form-contato form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    
+    .form-contato input {
+      padding: 0.6rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    
+    .form-contato button {
+      background: #44bd32;
+      color: white;
+      border: none;
+      padding: 0.8rem;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    
+    .form-contato button:hover {
+      background: #4cd137;
+    }
+    
+    footer {
+      text-align: center;
+      background: #273c75;
+      color: white;
+      padding: 1rem;
+    }
